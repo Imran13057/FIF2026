@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FIF2026 - The Future of Football Finance</title>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;800&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    * {margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth;}
+    body {font-family:'Poppins',sans-serif;background:#050505;color:white;overflow-x:hidden;}
+    body::before {
+      content:'';position:fixed;width:100%;height:100%;
+      background:radial-gradient(circle at top, rgba(255,196,0,0.15), transparent 60%);
+      z-index:-1;
+    }
+    header {
+      width:100%;padding:20px 8%;display:flex;justify-content:space-between;
+      align-items:center;position:sticky;top:0;background:rgba(0,0,0,0.7);
+      backdrop-filter:blur(10px);z-index:999;border-bottom:1px solid rgba(255,255,255,0.08);
+    }
+    .logo {font-family:'Orbitron',sans-serif;font-size:28px;font-weight:800;color:#ffc400;}
+    nav a {
+      color:white;text-decoration:none;margin-left:25px;transition:0.3s;font-weight:500;
+    }
+    nav a:hover {color:#ffc400;}
+    .hero {
+      min-height:100vh;display:flex;justify-content:center;align-items:center;
+      text-align:center;padding:80px 8%;flex-direction:column;
+    }
+    .hero h1 {
+      font-size:4rem;font-family:'Orbitron',sans-serif;color:#ffc400;margin-bottom:15px;
+    }
+    .hero p {
+      max-width:750px;font-size:1.2rem;line-height:1.8;color:#ddd;margin-bottom:35px;
+    }
+    .btn-group {display:flex;gap:20px;flex-wrap:wrap;justify-content:center;}
+    .btn {
+      padding:15px 35px;border-radius:50px;text-decoration:none;font-weight:600;
+      transition:0.3s ease;border:2px solid #ffc400;
+    }
+    .primary {background:#ffc400;color:black;}
+    .secondary {color:#ffc400;}
+    .btn:hover {
+      transform:translateY(-4px);box-shadow:0 0 25px rgba(255,196,0,0.35);
+    }
+    section {padding:100px 8%;}
+    .section-title {
+      text-align:center;font-size:2.5rem;margin-bottom:60px;
+      font-family:'Orbitron',sans-serif;color:#ffc400;
+    }
+    .cards {
+      display:grid;grid-template-columns:repeat(auto-fit, minmax(250px,1fr));gap:25px;
+    }
+    .card {
+      background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);
+      padding:35px;border-radius:20px;transition:0.3s;
+    }
+    .card:hover {transform:translateY(-8px);border-color:#ffc400;}
+    .card h3 {color:#ffc400;margin-bottom:15px;font-size:1.4rem;}
+    .card p {color:#ccc;line-height:1.7;}
+    .roadmap {
+      display:grid;grid-template-columns:repeat(auto-fit, minmax(260px,1fr));gap:30px;
+    }
+    .phase {
+      background:linear-gradient(145deg, rgba(255,196,0,0.1), rgba(255,255,255,0.03));
+      padding:35px;border-radius:20px;border:1px solid rgba(255,196,0,0.2);
+    }
+    .phase h3 {color:#ffc400;margin-bottom:15px;font-size:1.5rem;}
+    .phase ul {list-style:none;}
+    .phase ul li {margin-bottom:10px;color:#ddd;}
+    footer {
+      padding:40px 8%;text-align:center;border-top:1px solid rgba(255,255,255,0.08);
+      color:#999;
+    }
+    @media(max-width:768px){
+      .hero h1 {font-size:2.7rem;}
+      nav {display:none;}
+      .hero p {font-size:1rem;}
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">FIF2026</div>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#tokenomics">Tokenomics</a>
+    <a href="#roadmap">Roadmap</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>FIF2026</h1>
+  <p>
+    The Future Of Football Finance. A football-inspired crypto movement built for fans, community, memes, and the road to 2026.
+  </p>
+
+  <div class="btn-group">
+    <a href="https://pump.fun" class="btn primary" target="_blank">Launch on Pump.fun</a>
+    <a href="https://t.me/yourtelegram" class="btn secondary" target="_blank">Join Telegram</a>
+  </div>
+</section>
+
+<section id="about">
+  <h2 class="section-title">About FIF2026</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>Football Community</h3>
+      <p>Built for football lovers around the globe.</p>
+    </div>
+    <div class="card">
+      <h3>Meme Coin</h3>
+      <p>Community-driven hype and football energy.</p>
+    </div>
+    <div class="card">
+      <h3>2026 Vision</h3>
+      <p>Road to 2026 starts now with strong community momentum.</p>
+    </div>
+  </div>
+</section>
+
+<section id="tokenomics">
+  <h2 class="section-title">Tokenomics</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>Total Supply</h3>
+      <p>1,000,000,000 FIF</p>
+    </div>
+    <div class="card">
+      <h3>Liquidity</h3>
+      <p>40% Locked Liquidity</p>
+    </div>
+    <div class="card">
+      <h3>Blockchain</h3>
+      <p>Solana Network</p>
+    </div>
+  </div>
+</section>
+
+<section id="roadmap">
+  <h2 class="section-title">Roadmap</h2>
+  <div class="roadmap">
+    <div class="phase">
+      <h3>Phase 1</h3>
+      <ul>
+        <li>Website Launch</li>
+        <li>Social Setup</li>
+        <li>Pump.fun Launch</li>
+      </ul>
+    </div>
+
+    <div class="phase">
+      <h3>Phase 2</h3>
+      <ul>
+        <li>Community Growth</li>
+        <li>Trending Memes</li>
+        <li>Influencer Marketing</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<footer>
+  © 2026 FIF2026. All Rights Reserved.
+</footer>
+
+</body>
+</html>
